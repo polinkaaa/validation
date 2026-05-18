@@ -10,7 +10,7 @@
     "noUnusedParameters": true,
     "erasableSyntaxOnly": true,
     "noFallthroughCasesInSwitch": true,
-    /* Aliases (добавить эти две строки) */
+    /* Aliases */
     "paths": {
       "@/*": [
         "./src/*"
